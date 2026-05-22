@@ -1,6 +1,6 @@
 # Hi, I'm Parth 👋
 
-**ML Engineer & SDE** · NSUT CSE '27 · Delhi, India
+**ML Engineer & SDE** · NSUT CSDS '27 · Delhi, India
 
 I build systems at the intersection of machine learning and software engineering — from multimodal deep learning pipelines to production-grade web apps. I treat every project like it needs to run in the real world, not just a notebook.
 
